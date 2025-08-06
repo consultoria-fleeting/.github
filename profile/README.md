@@ -85,9 +85,11 @@
         <li>Front - Master Mobility (Next JS) <img style="height: 20px; " src="https://www.rlogical.com/wp-content/uploads/2021/08/Rlogical-Blog-Images-thumbnail.png" /></li>
     </a>
     <a target="_blank" href="https://github.com/consultoria-fleeting/app-condutor">
-      <li>App do Condutor (React Native) <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
+      <li>App do Condutor - SDK 50 (React Native) <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
     </a> 
-
+    <a target="_blank" href="https://github.com/consultoria-fleeting/fleeting-condutor">
+      <li>App do Condutor - SDK 53 (React Native) <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
+    </a> 
   <a target="_blank" href="https://github.com/consultoria-fleeting/templates-email">
       <li>Templates de E-MAILS (React) <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
     </a>
