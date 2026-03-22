@@ -75,6 +75,9 @@
     <a target="_blank" href="https://github.com/consultoria-fleeting/api-helpdesk">
         <li>API Help Desk <img style="height: 20px; " src="https://docs.nestjs.com/assets/logo-small.svg" /></li>
     </a>
+       <a target="_blank" href="https://github.com/consultoria-fleeting/api-financial">
+        <li>API Financeiro <img style="height: 20px; " src="https://docs.nestjs.com/assets/logo-small.svg" /></li>
+    </a>
   </ul>
 
 
