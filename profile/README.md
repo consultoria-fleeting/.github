@@ -78,6 +78,10 @@
        <a target="_blank" href="https://github.com/consultoria-fleeting/api-financial">
         <li>API Financeiro <img style="height: 20px; " src="https://docs.nestjs.com/assets/logo-small.svg" /></li>
     </a>
+    <a target="_blank" href="https://github.com/consultoria-fleeting/api-driver-scoring">
+        <li>API Ranking do condutor <img style="height: 20px; " src="https://docs.nestjs.com/assets/logo-small.svg" /></li>
+    </a>
+    
   </ul>
 
 
@@ -96,4 +100,19 @@
   <a target="_blank" href="https://github.com/consultoria-fleeting/templates-email">
       <li>Templates de E-MAILS (React) <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
     </a>
+  </ul>
+
+
+   <h3>Lambdas</h3>
+
+  <ul>
+    <a target="_blank" href="https://github.com/consultoria-fleeting/nest-serverless-integrations">
+        <li>Lambda de integrações<img style="height: 20px; " src="https://www.rlogical.com/wp-content/uploads/2021/08/Rlogical-Blog-Images-thumbnail.png" /></li>
+    </a>
+    <a target="_blank" href="https://github.com/consultoria-fleeting/nest-serverless-upload-handler">
+      <li>Lambda de uploads <img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
+    </a> 
+    <a target="_blank" href="https://github.com/consultoria-fleeting/nest-serverless-jobs">
+      <li>Lambda Jobs<img style="height: 20px; " src="https://d33wubrfki0l68.cloudfront.net/554c3b0e09cf167f0281fda839a5433f2040b349/ecfc9/img/header_logo.svg" /></li>
+    </a> 
   </ul>
